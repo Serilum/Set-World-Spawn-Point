@@ -1,7 +1,7 @@
 package com.serilum.setworldspawnpoint.util;
 
-import com.natamus.collective.config.DuskConfigModToggles;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.config.DuskConfigModToggles;
+import com.serilum.collective.services.Services;
 
 public class Util {
 	public static boolean isOtherSpawnPointModEnabled() {

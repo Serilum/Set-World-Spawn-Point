@@ -1,7 +1,7 @@
 package com.serilum.setworldspawnpoint;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.setworldspawnpoint.forge.config.IntegrateForgeConfig;
 import com.serilum.setworldspawnpoint.forge.events.ForgeWorldSpawnEvent;
 import com.serilum.setworldspawnpoint.util.Reference;

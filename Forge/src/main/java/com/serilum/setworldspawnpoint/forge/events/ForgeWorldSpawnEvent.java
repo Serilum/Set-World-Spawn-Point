@@ -1,6 +1,6 @@
 package com.serilum.setworldspawnpoint.forge.events;
 
-import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.collective.functions.WorldFunctions;
 import com.serilum.setworldspawnpoint.events.WorldSpawnEvent;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;

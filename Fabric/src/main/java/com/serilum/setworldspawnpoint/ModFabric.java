@@ -1,8 +1,8 @@
 package com.serilum.setworldspawnpoint;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveMinecraftServerEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveMinecraftServerEvents;
 import com.serilum.setworldspawnpoint.events.WorldSpawnEvent;
 import com.serilum.setworldspawnpoint.util.Reference;
 import net.fabricmc.api.ModInitializer;

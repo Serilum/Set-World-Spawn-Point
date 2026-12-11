@@ -1,7 +1,7 @@
 package com.serilum.setworldspawnpoint.events;
 
-import com.natamus.collective.functions.BlockPosFunctions;
-import com.natamus.collective.functions.PlayerFunctions;
+import com.serilum.collective.functions.BlockPosFunctions;
+import com.serilum.collective.functions.PlayerFunctions;
 import com.serilum.setworldspawnpoint.config.ConfigHandler;
 import com.serilum.setworldspawnpoint.util.Reference;
 import com.serilum.setworldspawnpoint.util.Util;
